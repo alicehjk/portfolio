@@ -1,4 +1,5 @@
 import './App.css';
+import profileImage from './img/profile.png';
 
 function App() {
   return (
@@ -6,10 +7,12 @@ function App() {
       {/* Header Section */}
       <header className="header">
         <div className="container">
+          
           <h1 className="name">Alice Kim</h1>
           <p className="subtitle">Full-Stack Software Engineer</p>
+          <img src={profileImage} alt="Profile" className="profile-image" />
           <p className="intro">
-            I'm a full-stack developer who loves bringing ideas to life through clean, scalable code.
+            Hi, I'm a full-stack developer who loves bringing ideas to life through clean, scalable code.
             Whether crafting seamless user experiences or optimizing performance behind the scenes,
             I'm passionate about making technology smarter, faster, and more human.
           </p>
@@ -25,7 +28,9 @@ function App() {
             <div className="timeline-period">Sep 2023 — Present</div>
             <div className="timeline-content">
               <h3>Software Engineer II</h3>
-              <p className="company">Qualia</p>
+              <p className="company">
+                <a href="https://www.qualia.com" target="_blank" rel="noopener noreferrer">Qualia</a>
+              </p>
               <p className="description">
                 <h4>Clear Team</h4>
                 <ul>
@@ -40,7 +45,9 @@ function App() {
             <div className="timeline-period">Mar 2022 — Sep 2023</div>
             <div className="timeline-content">
               <h3>Software Engineer I</h3>
-              <p className="company">Qualia</p>
+              <p className="company">
+                <a href="https://www.qualia.com" target="_blank" rel="noopener noreferrer">Qualia</a>
+              </p>
               <p className="description">
                 <h4>Marketplace Team</h4>
                 <ul>
@@ -57,7 +64,9 @@ function App() {
             <div className="timeline-period">Nov 2021 — Feb 2022</div>
             <div className="timeline-content">
               <h3>E-commerce Developer</h3>
-              <p className="company">Silk Software Corp.</p>
+              <p className="company">
+                <a href="https://www.silkcommerce.com/" target="_blank" rel="noopener noreferrer">Silk Software Corp.</a>
+              </p>
               <p className="description">
                 <ul>
                   <li>Developed responsive e-commerce storefronts using BigCommerce and Magento.</li>
@@ -71,7 +80,9 @@ function App() {
             <div className="timeline-period">Jul 2021 — Oct 2021</div>
             <div className="timeline-content">
               <h3>Junior Full Stack Engineer</h3>
-              <p className="company">NEWNEWlife</p>
+              <p className="company">
+                <a href="https://www.newnew.market/" target="_blank" rel="noopener noreferrer">NEWNEWlife</a>
+              </p>
               <p className="description">
                 <h4>Founding Developer</h4>
                   <ul>
@@ -86,7 +97,9 @@ function App() {
             <div className="timeline-period">Jul 2020 — Oct 2020</div>
             <div className="timeline-content">
               <h3>AI Research Assistant (Intern)</h3>
-              <p className="company">SRUniverse</p>
+              <p className="company">
+                <a href="https://www.sruniverse.kr/" target="_blank" rel="noopener noreferrer">SRUniverse</a>
+              </p>
               <p className="description">
                 <h4>Research Assistant</h4>
                 <ul>

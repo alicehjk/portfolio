@@ -19,3 +19,7 @@ code {
   font-family: 'Monaco', source-code-pro, Menlo, Consolas, 'Courier New',
     monospace;
 }
+
+.profile-image {
+  width: 200px;
+}
