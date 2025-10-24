@@ -336,3 +336,16 @@ a:active {
   background-color: transparent;
   text-decoration: underline;
 }
+
+.profile-image {
+  width: 200px;
+}
+
+.hobby-image {
+  width: 100px;
+}
+
+.img-arrow {
+  margin-left: 6px;
+  vertical-align: middle;
+}

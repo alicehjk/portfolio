@@ -1,5 +1,9 @@
 import './App.css';
 import profileImage from './img/profile.png';
+import gymImage from './img/gym.png';
+import catImage from './img/w_cat.png';
+import bjjImage from './img/bjj.png';
+import arrowLinkIcon from './img/arrow-link.svg';
 
 function App() {
   return (
@@ -9,12 +13,20 @@ function App() {
         <div className="container">
           
           <h1 className="name">Alice Kim</h1>
-          <p className="subtitle">Full-Stack Software Engineer</p>
           <img src={profileImage} alt="Profile" className="profile-image" />
+          <p className="subtitle">Full-Stack Software Engineer</p>
           <p className="intro">
-            Hi, I'm a full-stack developer who loves bringing ideas to life through clean, scalable code.
-            Whether crafting seamless user experiences or optimizing performance behind the scenes,
-            I'm passionate about making technology smarter, faster, and more human.
+            Hi, I'm a full-stack developer who loves turning ideas into reality with clean, scalable code. 
+            I enjoy building intuitive, high-performing products that make technology feel more human. 
+            Outside of work, I stay active with jiu-jitsu, hit the gym, and spend time with my cat.
+          </p>
+
+          <img src={gymImage} alt="Gym" className="hobby-image" />
+          <img src={catImage} alt="Cat" className="hobby-image" />
+          <img src={bjjImage} alt="BJJ" className="hobby-image" />
+
+          <p className="intro">
+            Outside of work, I stay active with jiu-jitsu, hit the gym, and spend time with my cat.
           </p>
         </div>
       </header>
@@ -29,7 +41,9 @@ function App() {
             <div className="timeline-content">
               <h3>Software Engineer II</h3>
               <p className="company">
-                <a href="https://www.qualia.com" target="_blank" rel="noopener noreferrer">Qualia</a>
+                <a href="https://www.qualia.com" target="_blank" rel="noopener noreferrer">Qualia
+                              <img alt="link to qualia" src={arrowLinkIcon} className="img-arrow"></img>
+</a>
               </p>
               <p className="description">
                 <h4>Clear Team</h4>
@@ -46,7 +60,10 @@ function App() {
             <div className="timeline-content">
               <h3>Software Engineer I</h3>
               <p className="company">
-                <a href="https://www.qualia.com" target="_blank" rel="noopener noreferrer">Qualia</a>
+                <a href="https://www.qualia.com" target="_blank" rel="noopener noreferrer">
+                  Qualia
+                  <img alt="link to qualia" src={arrowLinkIcon} className="img-arrow"></img>
+                </a>
               </p>
               <p className="description">
                 <h4>Marketplace Team</h4>
@@ -65,7 +82,10 @@ function App() {
             <div className="timeline-content">
               <h3>E-commerce Developer</h3>
               <p className="company">
-                <a href="https://www.silkcommerce.com/" target="_blank" rel="noopener noreferrer">Silk Software Corp.</a>
+                <a href="https://www.silkcommerce.com/" target="_blank" rel="noopener noreferrer">
+                  Silk Software Corp.
+                  <img alt="link to silkSoftware" src={arrowLinkIcon} className="img-arrow"></img>
+                </a>
               </p>
               <p className="description">
                 <ul>
@@ -81,7 +101,10 @@ function App() {
             <div className="timeline-content">
               <h3>Junior Full Stack Engineer</h3>
               <p className="company">
-                <a href="https://www.newnew.market/" target="_blank" rel="noopener noreferrer">NEWNEWlife</a>
+                <a href="https://www.newnew.market/" target="_blank" rel="noopener noreferrer">
+                  NEWNEWlife
+                  <img alt="link to newnewlife" src={arrowLinkIcon} className="img-arrow"></img>
+                </a>
               </p>
               <p className="description">
                 <h4>Founding Developer</h4>
@@ -98,7 +121,10 @@ function App() {
             <div className="timeline-content">
               <h3>AI Research Assistant (Intern)</h3>
               <p className="company">
-                <a href="https://www.sruniverse.kr/" target="_blank" rel="noopener noreferrer">SRUniverse</a>
+                <a href="https://www.sruniverse.kr/" target="_blank" rel="noopener noreferrer">
+                  SRUniverse
+                  <img alt="link to sruniverse" src={arrowLinkIcon} className="img-arrow"></img>
+                </a>
               </p>
               <p className="description">
                 <h4>Research Assistant</h4>
@@ -182,12 +208,15 @@ function App() {
           <div className="links">
             <a href="https://github.com/alicehjk" target="_blank" rel="noopener noreferrer">
               GitHub
+              <img alt="link to github" src={arrowLinkIcon} className="img-arrow"></img>
             </a>
             <a href="https://linkedin.com/in/alicehjk" target="_blank" rel="noopener noreferrer">
               LinkedIn
+              <img alt="link to linkedin" src={arrowLinkIcon} className="img-arrow"></img>
             </a>
-            <a href="mailto:hyejik5@uci.edu">
+            <a href="mailto:alicekim.dev@gmail.com">
               Email
+              <img alt="link to email" src={arrowLinkIcon} className="img-arrow"></img>
             </a>
           </div>
         </div>
